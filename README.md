@@ -46,22 +46,6 @@ I'm **Sathish**, a full-stack developer from **India** and the founder of **[Aar
 
 ---
 
-## 🌟 Featured work
-
-| Project | What it is | Built with |
-|---|---|---|
-| 🏢 **[Aaradhya Eywa](https://www.aaradhyaeywa.com)** | My studio's website, prerendered for SEO | React · Vite · Tailwind · Framer Motion |
-| 🏨 **[Trendz Service Apartments](https://www.trendzserviceapartments.com)** | Booking-focused website for a serviced-apartment brand in Chennai | React · Vite · Tailwind |
-| 🏋️ **Muscle Markz Fitness** | Two-branch fitness studio site (Velachery + Madipakkam) on one domain | React · Vite · Framer Motion |
-| 💪 **SUB 60 Gym** | Gym website with programs, reviews and WhatsApp booking | React · Vite |
-| 🎓 **IICS** | Website for a UPSC civil-services coaching institute | React · Vite · Framer Motion |
-| 🧠 **MINCO** | Personality quiz where friends answer about you and an AI robot analyst explains the results | React · Supabase |
-| 📒 **ShopBook** | Shop accounts, customer ledger and staff management | React · TypeScript · Supabase |
-| 🧾 **Billing App** | Mobile billing with thermal-printer and PDF invoices | React Native |
-| 🕒 **Mint Attendance** | Staff attendance and payroll app for businesses | Expo · React Native · Supabase |
-
----
-
 ## 📊 GitHub stats
 
 <p align="center">
